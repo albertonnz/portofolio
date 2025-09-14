@@ -1,0 +1,120 @@
+// Variabel warna & font
+$primary: #06b6d4;
+$dark: #0f172a;
+$card: #1e293b;
+$text: #e2e8f0;
+$muted: #94a3b8;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: $text;
+}
+
+// Header / Hero
+.hero {
+  text-align: center;
+  background: $dark;
+  padding: 3rem 1rem;
+
+  .profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid $primary;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    margin: 0.2rem 0;
+    font-size: 2rem;
+  }
+
+  .tagline {
+    color: $muted;
+    font-size: 1.1rem;
+  }
+
+  .contact {
+    margin-top: 0.6rem;
+    a {
+      color: $primary;
+      text-decoration: none;
+      margin: 0 0.4rem;
+      &:hover { text-decoration: underline; }
+    }
+  }
+}
+
+// Layout & Card
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.card {
+  background: $card;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+
+  h2 {
+    margin-top: 0;
+    color: $primary;
+  }
+}
+
+// Skills tag
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+
+  span {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: .4rem .8rem;
+    border-radius: 999px;
+    font-size: .9rem;
+    color: $muted;
+  }
+}
+
+// Projects
+.projects {
+  display: grid;
+  gap: 1rem;
+
+  .project {
+    background: rgba(255,255,255,0.03);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.05);
+
+    h3 {
+      margin-top: 0;
+      color: $primary;
+    }
+
+    p {
+      margin: .3rem 0 0 0;
+      color: $muted;
+    }
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: $muted;
+  font-size: .9rem;
+}

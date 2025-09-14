@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+}
+
+.hero {
+  text-align: center;
+  background: #0f172a;
+  padding: 3rem 1rem;
+}
+.hero .profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: 4px solid #06b6d4;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  margin-bottom: 1rem;
+}
+.hero h1 {
+  margin: 0.2rem 0;
+  font-size: 2rem;
+}
+.hero .tagline {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+.hero .contact {
+  margin-top: 0.6rem;
+}
+.hero .contact a {
+  color: #06b6d4;
+  text-decoration: none;
+  margin: 0 0.4rem;
+}
+.hero .contact a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+.card h2 {
+  margin-top: 0;
+  color: #06b6d4;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.skills span {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.projects {
+  display: grid;
+  gap: 1rem;
+}
+.projects .project {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.projects .project h3 {
+  margin-top: 0;
+  color: #06b6d4;
+}
+.projects .project p {
+  margin: 0.3rem 0 0 0;
+  color: #94a3b8;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}/*# sourceMappingURL=style.css.map */
